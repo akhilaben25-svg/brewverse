@@ -2,3 +2,4 @@
 Americano
 Double Espresso
 Macchiato
+FlatWhite
