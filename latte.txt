@@ -2,3 +2,4 @@ Latte
 Vanilla
 Hazelnut
 Pumpkin
+Caramel
