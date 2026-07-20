@@ -1,2 +1,3 @@
 # Coffee Menu
 Espresso
+Latte
