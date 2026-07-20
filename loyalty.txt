@@ -1,3 +1,4 @@
 # Loyalty
 Bronze
 Silver
+Gold
